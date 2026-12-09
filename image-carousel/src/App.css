@@ -1,0 +1,38 @@
+
+body {
+  font-family: Arial;
+  background: #eee;
+  text-align: center;
+}
+
+.container {
+  padding: 30px;
+}
+
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+img {
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+button {
+  padding: 12px;
+  font-size: 20px;
+  cursor: pointer;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+p {
+  font-size: 18px;
+}
